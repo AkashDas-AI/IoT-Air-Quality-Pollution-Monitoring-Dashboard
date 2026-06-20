@@ -1,0 +1,36 @@
+# ==================================================
+# IoT Air Quality & Pollution Monitoring Dashboard
+# Python Dependencies
+# ==================================================
+
+# Data Processing
+pandas>=2.2.0
+numpy>=2.0.0
+
+# Visualization
+plotly>=6.0.0
+
+# Dashboard
+streamlit>=1.45.0
+
+# HTTP Requests
+requests>=2.32.0
+
+# Environment Variables
+python-dotenv>=1.1.0
+
+# Optional Utilities
+matplotlib>=3.10.0
+
+# Date & Time Handling
+python-dateutil>=2.9.0
+
+# Logging & Progress Utilities
+tqdm>=4.67.0
+
+# PDF Generation
+reportlab>=4.0.0
+
+# Testing
+pytest==8.4.1
+pytest-cov==6.2.1
